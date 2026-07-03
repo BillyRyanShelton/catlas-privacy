@@ -2,16 +2,17 @@
 
 **Effective date:** June 7, 2026
 
-Catlas ("the app", "we", "us") is a novelty app that makes cartoon cats walk
-across your screen. We respect your privacy. This policy explains what data the
-app does and does not handle.
+Catlas ("the app", "we", "us") is a novelty app that makes cartoon cats appear
+on your screen. We respect your privacy. This policy explains what data the
+app does and does not handle. It applies to Catlas on both the Apple App Store
+and Google Play.
 
 ## The short version
 
 **Catlas does not collect your personal data for analytics or advertising, and
 we never sell or share it.** There are no accounts, no logins, no analytics, and
 no ads. The app makes no network requests except when you make an optional
-in-app purchase, which is handled by Google Play and our payments provider
+in-app purchase, which is handled by the app store and our payments provider
 (RevenueCat) to deliver and restore the cat packs you buy (see "Purchases" below).
 
 ## Information we collect
@@ -35,26 +36,26 @@ through, or visible to, any external server.
 ## Purchases
 
 Catlas offers optional **one-time in-app purchases** (cat packs). Purchases are
-processed by **Google Play** and managed by **RevenueCat, Inc.**, our
-payments/entitlement provider. To deliver and restore what you buy, these
-services process:
+processed by the **Apple App Store** or **Google Play** and managed by
+**RevenueCat, Inc.**, our payments/entitlement provider. To deliver and restore
+what you buy, these services process:
 
 - which products you purchased and the transaction status, and
 - a randomly generated, anonymous app-user identifier (not tied to your name).
 
-Your payment details (such as your card) are handled entirely by Google Play —
+Your payment details (such as your card) are handled entirely by Apple or Google —
 we never see or store them. We do not use purchase data for advertising and we
-do not sell it. For details, see Google Play's and RevenueCat's privacy policies.
+do not sell it. For details, see Apple's, Google Play's, and RevenueCat's privacy
+policies.
 
-## Permissions we request, and why
+## Device capabilities we use, and why
 
-- **Display over other apps (overlay):** so cats can walk across the screen
-  while you use other apps. This is the core feature.
 - **Notifications:** to optionally let you know when a cat has visited.
-- **Run at startup (boot completed):** to re-schedule cat appearances after
-  your phone restarts so the app keeps working without being reopened.
-- **Vibrate:** for optional haptic feedback.
-- **Billing (in-app purchases):** to offer optional cat packs for purchase via Google Play.
+- **Vibration/haptics:** for optional haptic feedback.
+- **In-app purchases:** to offer optional cat packs via the app store.
+- **(Android only) Display over other apps:** so cats can walk across the screen
+  while you use other apps; and **run at startup**, to re-schedule cat
+  appearances after a restart. These are not used on iOS.
 
 We do **not** request access to your microphone, camera, contacts, location,
 photos, files, or any other personal information.
